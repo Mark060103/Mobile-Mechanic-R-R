@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="es" data-type="service" data-radius="sharp" data-buttons="solid" data-motion="full">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111317">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="description" content="Mecánica a domicilio en Miami. Diagnóstico, batería, frenos y mantenimiento disponible las 24 horas.">
+  <meta property="og:title" content="Mobile Mechanic R&R | Mecánica a domicilio en Miami">
+  <meta property="og:description" content="Servicio móvil de mecánica en Miami disponible las 24 horas.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Mobile Mechanic R&R | Mecánica a domicilio en Miami</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#top">Saltar al contenido</a>
+
+  <header class="nav" aria-label="Navegación principal">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#top" aria-label="Mobile Mechanic R&amp;R, inicio">
+        <span class="brand__mark" aria-hidden="true">R&amp;R</span>
+        <span class="brand__name">MOBILE MECHANIC R&amp;R</span>
+      </a>
+      <span class="nav__badge">24/7 <span>EN MIAMI</span></span>
+      <div class="language-switch" role="group" aria-label="Idioma">
+        <button class="language-switch__button is-active" type="button" data-lang="es" aria-pressed="true">ES</button>
+        <span aria-hidden="true">|</span>
+        <button class="language-switch__button" type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--primary nav__action" href="#solicitar" data-i18n="navHelp">Pedir ayuda</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="nav-menu" aria-label="Secciones">
+        <a href="#servicios" data-i18n="navServices">Servicios</a>
+        <a href="#solicitar" data-i18n="navRequest">Solicitar servicio</a>
+        <a href="#ubicacion" data-i18n="navLocation">Ubicación</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section" id="inicio" style="--h: 1" data-enter>
+      <div class="hero__photo" aria-hidden="true"></div>
+      <div class="wrap hero__inner">
+        <div class="hero__status" aria-live="polite"><span></span><strong data-i18n="availableNow">Disponible ahora · 24/7</strong><small data-i18n="dispatchMessage">Despacho rápido disponible</small></div>
+        <h1 data-i18n="heroTitle">Mecánica a domicilio en Miami</h1>
+        <p class="hero__lead" data-i18n="heroLead">Diagnóstico y reparación móvil cuando el carro falla. Llegamos a tu ubicación y coordinamos todo por WhatsApp.</p>
+        <div class="btn-row hero__actions">
+          <a class="btn btn--primary" href="#solicitar" data-i18n="heroWhatsApp">Solicitar por WhatsApp</a>
+          <a class="btn btn--secondary" href="#servicios" data-i18n="heroServices">Ver servicios</a>
+        </div>
+        <div class="hero__facts" aria-label="Información del servicio">
+          <span>Respuesta directa</span>
+          <span>Servicio móvil</span>
+          <span>Miami 24/7</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicios" style="--h: 2">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">SERVICIO AUTOMOTRIZ MÓVIL</p>
+          <h2>Servicios y precios</h2>
+        </header>
+
+        <div class="filters" role="group" aria-label="Filtrar servicios">
+          <button class="filter is-active" type="button" data-filter="todos" aria-pressed="true" data-i18n="filterAll">Todos</button>
+          <button class="filter" type="button" data-filter="diagnostico" aria-pressed="false" data-i18n="filterDiagnostic">Diagnóstico y Eléctrico</button>
+          <button class="filter" type="button" data-filter="frenos" aria-pressed="false" data-i18n="filterBrakes">Frenos y Suspensión</button>
+          <button class="filter" type="button" data-filter="mantenimiento" aria-pressed="false" data-i18n="filterMaintenance">Mantenimiento</button>
+        </div>
+
+        <div class="service-grid" data-service-grid>
+          <article class="service-card" data-category="diagnostico">
+            <div class="service-card__icon" aria-hidden="true">DX</div>
+            <div class="service-card__top">
+              <h3>Diagnóstico de falla</h3>
+              <strong class="price" data-assumed>Desde $65</strong>
+            </div>
+            <p>Escáner a domicilio y revisión inicial del sistema.</p>
+          </article>
+
+          <article class="service-card" data-category="diagnostico">
+            <div class="service-card__icon" aria-hidden="true">12V</div>
+            <div class="service-card__top">
+              <h3>Batería o alternador</h3>
+              <strong class="price" data-assumed>Desde $95</strong>
+            </div>
+            <p>Prueba de carga, arranque y reemplazo cuando aplique.</p>
+          </article>
+
+          <article class="service-card" data-category="frenos">
+            <div class="service-card__icon" aria-hidden="true">BR</div>
+            <div class="service-card__top">
+              <h3>Pastillas y discos</h3>
+              <strong class="price" data-assumed>Desde $180</strong>
+            </div>
+            <p>Inspección y cambio de frenos en tu ubicación.</p>
+          </article>
+
+          <article class="service-card" data-category="mantenimiento">
+            <div class="service-card__icon" aria-hidden="true">ACE</div>
+            <div class="service-card__top">
+              <h3>Cambio de aceite</h3>
+              <strong class="price" data-assumed>Desde $75</strong>
+            </div>
+            <p>Cambio de aceite y filtros según las especificaciones del vehículo.</p>
+          </article>
+
+          <article class="service-card" data-category="frenos">
+            <div class="service-card__icon" aria-hidden="true">ST</div>
+            <div class="service-card__top">
+              <h3>Suspensión y arranque</h3>
+              <strong class="price" data-assumed>Desde $90</strong>
+            </div>
+            <p>Revisión de componentes de suspensión y sistema de arranque.</p>
+          </article>
+        </div>
+        <p class="price-note">Precios orientativos sujetos a diagnóstico y modelo del vehículo.</p>
+      </div>
+    </section>
+
+    <section class="section triage" id="triaje">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow" data-i18n="triageEyebrow">TRIAJE RÁPIDO</p>
+          <h2 data-i18n="triageTitle">¿Qué le pasa a tu auto?</h2>
+        </header>
+
+        <div class="symptom-grid" role="group" aria-label="Síntomas frecuentes">
+          <button class="symptom" type="button" data-symptom="No arranca / hace clic" data-option="optionDiagnostic"><strong data-i18n="symptomNoStart">No arranca / hace clic</strong><span data-i18n="symptomNoStartHint">Prueba encender las luces. Si quedan débiles, revisa la batería.</span></button>
+          <button class="symptom" type="button" data-symptom="Luz Check Engine" data-option="optionDiagnostic"><strong data-i18n="symptomCheck">Luz Check Engine</strong><span data-i18n="symptomCheckHint">Evita viajes largos hasta identificar el código de falla.</span></button>
+          <button class="symptom" type="button" data-symptom="Se sobrecalienta" data-option="optionDiagnostic"><strong data-i18n="symptomHeat">Se sobrecalienta</strong><span data-i18n="symptomHeatHint">Detén el motor si sube la temperatura. No abras el radiador caliente.</span></button>
+          <button class="symptom" type="button" data-symptom="Ruido al frenar" data-option="optionBrakes"><strong data-i18n="symptomBrake">Ruido al frenar</strong><span data-i18n="symptomBrakeHint">Reduce la velocidad y evita frenar a fondo hasta revisar los frenos.</span></button>
+          <button class="symptom" type="button" data-symptom="Batería descargada" data-option="optionBattery"><strong data-i18n="symptomBattery">Batería descargada</strong><span data-i18n="symptomBatteryHint">Revisa si las luces están encendidas o la batería tiene corrosión.</span></button>
+          <button class="symptom" type="button" data-symptom="Otro problema" data-option="optionOther"><strong data-i18n="symptomOther">Otro problema</strong><span data-i18n="symptomOtherHint">Describe el síntoma con detalle en el mensaje de WhatsApp.</span></button>
+        </div>
+        <p class="triage__hint" data-triage-hint role="status"></p>
+      </div>
+    </section>
+
+    <section class="section coverage" id="cobertura">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow" data-i18n="coverageEyebrow">Cobertura Miami-Dade</p>
+          <h2 data-i18n="coverageTitle">Zonas de servicio</h2>
+        </header>
+        <div class="zone-list" aria-label="Zonas de cobertura">
+          <span>Downtown</span><span>Brickell</span><span>Wynwood</span><span>Little Havana</span><span>Coral Gables</span><span>Hialeah</span><span>Doral</span><span>Kendall</span><span>Miami Beach</span>
+        </div>
+
+        <div class="steps">
+          <article><strong>1</strong><div><h3 data-i18n="step1Title">Elige la falla</h3><p data-i18n="step1Text">Selecciona un síntoma o envía tu ubicación.</p></div></article>
+          <article><strong>2</strong><div><h3 data-i18n="step2Title">Recibe una cotización</h3><p data-i18n="step2Text">Coordina el servicio por WhatsApp.</p></div></article>
+          <article><strong>3</strong><div><h3 data-i18n="step3Title">El mecánico llega</h3><p data-i18n="step3Text">Nuestro servicio móvil va hasta donde estás.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section request" id="solicitar" style="--h: 2">
+      <div class="wrap request__grid">
+        <div class="request__copy">
+          <p class="eyebrow">COORDINAR EL SERVICIO</p>
+          <h2>Solicita ayuda por WhatsApp</h2>
+          <p>Completa los datos del vehículo y la falla. El mensaje se abre listo para enviar.</p>
+          <div class="request__number">
+            <span>Canal directo</span>
+            <strong>WhatsApp 24/7</strong>
+          </div>
+        </div>
+
+        <form class="booking-form" id="service-form" novalidate>
+          <div class="field">
+            <label for="vehicle" data-i18n="vehicleLabel">Marca, modelo y año</label>
+            <input id="vehicle" name="vehicle" type="text" autocomplete="off" placeholder="Ej: Toyota Corolla 2018" data-i18n-placeholder="vehiclePlaceholder" required>
+            <span class="field__error" id="vehicle-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="service-type" data-i18n="serviceLabel">Tipo de falla o servicio</label>
+            <select id="service-type" name="service" required>
+              <option value="" data-i18n="selectOption">Selecciona una opción</option>
+              <option data-i18n="optionDiagnostic">Diagnóstico de falla / escáner</option>
+              <option data-i18n="optionBattery">Cambio de batería o alternador</option>
+              <option data-i18n="optionBrakes">Pastillas y discos de freno</option>
+              <option data-i18n="optionOil">Cambio de aceite y filtros</option>
+              <option data-i18n="optionSuspension">Revisión de suspensión / arranque</option>
+              <option data-i18n="optionOther">Otra falla</option>
+            </select>
+            <span class="field__error" id="service-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="location" data-i18n="locationLabel">Zona o dirección en Miami</label>
+            <input id="location" name="location" type="text" autocomplete="street-address" placeholder="Ej: Brickell, Miami" data-i18n-placeholder="locationPlaceholder" required>
+            <button class="gps-button" type="button" data-gps-button><span aria-hidden="true">⌖</span><span data-i18n="shareGps">Compartir ubicación GPS</span></button>
+            <p class="gps-status" data-gps-status role="status"></p>
+            <span class="field__error" id="location-error"></span>
+          </div>
+
+          <button class="btn btn--primary form__submit" type="submit" data-i18n="sendWhatsApp">Enviar solicitud por WhatsApp</button>
+          <p class="form__status" role="status" data-form-status></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section location" id="ubicacion" style="--h: 1">
+      <div class="wrap location__grid">
+        <div class="location__main">
+          <p class="eyebrow" data-i18n="baseEyebrow">BASE EN MIAMI</p>
+          <h2 data-i18n="locationTitle">Servicio móvil disponible las 24 horas</h2>
+          <address>2625 NW 22nd Ct, Miami, FL 33142</address>
+        </div>
+        <div class="location__status">
+          <strong>24/7</strong>
+          <span data-i18n="everyDay">Atención todos los días</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing">
+    <div class="wrap closing__inner">
+      <div class="closing__brand">
+        <span class="brand__mark" aria-hidden="true">R&amp;R</span>
+        <span>MOBILE MECHANIC R&amp;R</span>
+      </div>
+      <p>Servicio mecánico móvil en Miami.</p>
+      <div class="closing__legal">
+        <span>© <span data-year></span> Mobile Mechanic R&amp;R</span>
+        <span>Propuesta demo. Precios y disponibilidad pueden cambiar.</span>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="actionbar" aria-label="Acciones rápidas">
+    <a class="btn btn--primary" href="#solicitar">Pedir ayuda por WhatsApp</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
